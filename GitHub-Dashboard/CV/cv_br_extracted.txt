@@ -1,0 +1,71 @@
+Alessandro Ferreira Pereira
+Desenvolvedor .Net
+📞 Telefone: +55 12 99117-6527 | 📧 Email: datacrash.job@gmail.com 🔗 LinkedIn: linkedin.com/in/datacrash
+Resumo Profissional
+Sou um entusiasta incansável da inovação e comprometido com o compartilhamento de conhecimento com minha equipe. Mantenho-me constantemente atualizado com as tecnologias mais recentes e mantenho um estreito contato com a comunidade de desenvolvedores, participando ativamente de eventos e interagindo com MVPs e influenciadores de tecnologia. Minha missão é trazer as últimas tendências para enriquecer e agregar valor à minha equipe.
+Minha experiência abrange uma variedade de cenários, desde microsserviços isolados até módulos integrados de um ERP monolítico. Inicialmente, minha carreira se concentrou em um ERP no setor de Gestão Pública, com experiência destacada nas áreas de Folha de Pagamento/RH, Administração, Saúde, Finanças, Tributos, Educação e Jurídico, entre outras.
+Habilidades Técnicas
+💼	Linguagens: C#, .Net Core 8, SQL Server, EF, Dapper, WebAPI RESTful, WebServices, WCF, Razor Pages
+🌐	Tecnologias Adicionais: NodeJS, Typescript, NestJS e NextJS, Prisma, PostgreSQL, MySQL, SQL Server, Oracle, Delphi 7 e XE2, Interbase/Firebird, Versionamento GIT (inclusive GitFlow) e SVN, Docker
+🚀	Metodologias e Frameworks: MVC, MVP, MVVM, DDD, Scrum, KanBan, Testes Unitários, Azure DevOps
+💻	Front-End: HTML, CSS, JavaScript, Typescript, Angular, React, TailwindCSS
+Formação Acadêmica
+🎓 Técnico em Processamento de Dados - IDESA, Taubaté/SP (1994 – 1996) 
+🎓 Ciências da Computação (Falta TCC) - Faculdade Anhanguera, Taubaté/SP (2006 – 2009)
+Habilidades Pessoais
+👥 Trabalho em equipe | 💡 Criatividade | 🧩 Solução de Problemas📊 Organização | 🎓 Mentoria e Compartilhamento de Conhecimento | 🚀 Liderança
+Idiomas
+🇬🇧 Inglês 📖 Leitura e Escrita Avançada | 💬 Conversação Intermediária
+Experiência Profissional
+DS3 (alocado na C&amp;A) - Dez/2025 – Atual (Temporário com Previsão de Término em Maio)
+💼	Migração de boa parte dos sistemas da atual plataforma de Ecommerce, criando uma nova plataforma estratégica.
+🛠️	Tecnologias utilizadas: .Net 4.5.2 a 8, Node/TS, RESTful API, DDD, Clean Arch, EF e Dapper, SQL e NoSQL, Kafka, VTEX, DevOps (CI/CD, Secrets, K8S), versionamento Git.
+Iventis (alocado na Carglass) - Jan/2025 – Out/2025 (Proj Hora Fechada)
+💼	Sustentação de BackOffice e Desenvolvimento de Projeto de Integração dos sistemas de Operações com Protheus, substituindo o ERP legado.
+🛠️	Tecnologias utilizadas: .Net Core 8, Docker, WebAPI, DDD, Clean Arch, Dapper, SQL Server, versionamento Git.
+Elo (alocado na EcoRodovias) - Dez/2023 – Jun/2024 (Proj Hora Fechada)
+💼	Sustentação de legado e evolução de sistemas para a gestão de obras das rodovias.
+🛠️	Tecnologias utilizadas: .Net, WebAPI, MVC, SQL Server, Oracle, versionamento Git.
+Freelancing - Mar/2023 – Atual
+💼	Desenvolvimento de demandas pontuais.
+🛠️	Tecnologias utilizadas: .Net 7, WebAPI, EF, SQL Server, gestão ágil, versionamento Git (GitHub e Azure), NodeJS, NestJS, NextJS, Prisma, ReactJs, Tailwind.
+Iventis (alocado na LTM Fidelidade) - Dez/2022 – Mar/2023 (Proj Hora Fechada)
+💼	Desenvolvimento de novos sistemas e migração de sistemas legados de catálogos de sistema de fidelidade.
+🛠️	Tecnologias utilizadas: .Net 6, WebAPI, Clean Architecture, SQL Server, MongoDB, gestão ágil, versionamento Git (Azure DevOps).
+Impulso Network (alocado na FagronTech) - Set/2022 – Nov/2022 (Proj Hora Fechada)
+💼	Desenvolvimento de ERP para Farmácias de Manipulação. 
+🛠️	Tecnologias utilizadas: .Net 6, WebAPI, Angular, Dapper, SQL Server, CosmosDB, gestão ágil, versionamento Git (Azure DevOps).
+KXP Consulting - Jul/2022 – Ago/2022 (Proj Descontinuado)
+💼	Desenvolvimento de ferramenta de monitoramento para SRE.
+🛠️	Tecnologias utilizadas: Node, Nest, TypeScript, Prisma, Postgre, gestão ágil, versionamento Git (GitHub e Azure).
+Freelancing - Jan/2022 – Jul/2022
+💼	Desenvolvimento de projeto particular.
+🛠️	Tecnologias utilizadas: Lua, .Net 6, WebAPI, EF, SQL Server, gestão ágil, versionamento Git (GitHub e Azure).
+NTT DATA (alocado no Itaú) - Jun/2021 – Dez/2021 (Proj Hora Fechada)
+💼	Trabalho em projetos como Comunidade Agro, Comunidade de Dados e Analytics Pessoas.
+🛠️	Tecnologias utilizadas: .Net Full e Core, WebAPI, EF, SQL Server, DDD, MVC, MVVM, Angular, AWS, Agile, Git.
+Pasquali Solution (alocado na MXM Sistemas) - Set/2020 – Abr/2021 (Proj Hora Fechada)
+💼	Migração de Módulos do ERP de Delphi para .Net.
+🛠️	Tecnologias utilizadas: .Net 4.5, WebServices, NHibernate, Oracle, gestão ágil, versionamento SVN.
+Freelancing - Jan/2020 – Set/2020
+💼	Desenvolvimento de demandas pontuais.
+🛠️	Tecnologias utilizadas: .Net (Full e Core), WebAPI, EF, SQL Server, gestão ágil, versionamento Git (GitHub e Azure).
+Impulso Network (alocado na Braspag) - Out/2019 – Dez/2019 (Proj Descontinuado)
+💼	Desenvolvimento de um backoffice para sistema de meios de pagamento.
+🛠️	Tecnologias utilizadas: C# com .Net Full e Core, WebAPI, EF, SQL Server, arquitetura MVVM, gestão ágil (Azure DevOps).
+MPS (alocado no TJ-SP) - Mai/2019 – Ago/2019 (Proj Temporário)
+💼	Desenvolvimento de um portal de informações da carreira dos magistrados.
+🛠️	Tecnologias utilizadas: C# com .Net Full e Core, MVC5, EF, SQL Server, Razor Pages com AngularJS adaptado, arquitetura MVVM, gestão ágil (Azure DevOps).
+NTProjects - Ago/2016 – Abr/2019
+💼	Desenvolvimento de sistemas de rotinas típicas de ERPs.
+🛠️	Tecnologias utilizadas: .Net Full e Core, WebAPI, EF, SQL Server, Angular, gestão de projeto através do Azure DevOps, metodologia ágil.
+EMBRAS - Nov/2013 – Jun/2016
+💼	Desenvolvimento com Delphi (Sustentação, Evolução e Estabilização do legado)
+TDS Software (alocado na TV Bandeirantes) - Mai/2012 – Ago/2012
+🚀	Desenvolvimento com Delphi com SQL Server e integração com Protheus.
+Selectron (alocado na Prefeitura de Tremembé/SP) - Mai/2008 – Nov/2011
+💼	Suporte do Sistema de Gestão da Saúde (Prefeitura) e dos sistemas do DataSUS (Ministério da Saúde).
+🚀	Desenvolvimento em Delphi e Administrador do Servidor de Dados (SQL Server).
+EMBRAS - Dez/2001 – Jan/2004
+🚀	Desenvolvimento de ERP de gestão pública em Delphi.
+💼	Participação na criação de diversos módulos.
